@@ -47,44 +47,21 @@ Building scalable web & mobile applications with modern cloud and DevOps practic
 ### Databases
 
 <p>
+<a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="50" height="50"/> </a> 
 <img src="https://skillicons.dev/icons?i=mysql,postgresql" />
-<img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white" />
 </p>
 
 ### Tools
 
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,vercel" />
-<img src="https://img.shields.io/badge/IIS-0078D7?style=flat-square&logo=microsoft&logoColor=white" />
-<img src="https://img.shields.io/badge/Ansible-EE0000?style=flat-square&logo=ansible&logoColor=white" />
+<img src="https://skillicons.dev/icons?i=git,vercel" />
 </p>
 
 ---
 
-## 📚 Currently Learning
 
-- ☁️ Microsoft Azure
-- ⚙️ Cloud Infrastructure
-- 🚀 DevOps Best Practices
-
----
-
-## 🏅 Certifications
-
-- ✅ KodeKloud
-- ✅ Scrimba
-
----
 
 ## 📊 GitHub Stats
-
-<p align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=YMB01&show_icons=true&theme=transparent&hide_border=true"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YMB01&layout=compact&theme=transparent&hide_border=true"/>
-
-</p>
 
 <p align="center">
 
@@ -92,19 +69,6 @@ Building scalable web & mobile applications with modern cloud and DevOps practic
 
 </p>
 
----
 
-## 🤝 Let's Connect
 
-<p align="left">
-<a href="https://ymb-portfolio.vercel.app/">🌐 Portfolio</a><br>
-<a href="https://www.linkedin.com/in/yohannis-mulugeta-7004242a1">💼 LinkedIn</a>
-</p>
 
----
-
-<div align="center">
-
-*"Code. Automate. Deploy. Repeat."*
-
-</div>
